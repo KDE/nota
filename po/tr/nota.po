@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: nota\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
-"PO-Revision-Date: 2026-11-23 17:59+0300\n"
+"PO-Revision-Date: 2026-12-05 21:02+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -452,7 +452,7 @@ msgstr "Metni yeni satırlara kaydırın."
 #: views/widgets/SettingsDialog.qml:100
 #, kde-format
 msgid "Syntax Highlighting Languages"
-msgstr "Sözdizim Vurgulama Dilleri"
+msgstr "Söz Dizimi Vurgulama Dilleri"
 
 #: views/widgets/SettingsDialog.qml:101
 #, kde-format
@@ -462,12 +462,12 @@ msgstr "Kullanılabilir dilleri görüntüleyin."
 #: views/widgets/SettingsDialog.qml:113
 #, kde-format
 msgid "Syntax Highlighting"
-msgstr "Sözdizim Vurgulama"
+msgstr "Söz Dizimi Vurgulama"
 
 #: views/widgets/SettingsDialog.qml:114
 #, kde-format
 msgid "Enable syntax highlighting for supported languages."
-msgstr "Desteklenen diller için sözdizimi vurgulamasını etkinleştirin."
+msgstr "Desteklenen diller için söz dizimi vurgulamasını etkinleştirin."
 
 #: views/widgets/SettingsDialog.qml:126
 #, kde-format
@@ -480,8 +480,8 @@ msgid ""
 "Configure the color scheme of the syntax highlighting. This configuration is "
 "not applied for rich text formats."
 msgstr ""
-"Sözdizim vurgulamasının stilini yapılandırın. Bu yapılandırma, zengin metin "
-"biçimlerine uygulanmaz."
+"Söz dizimi vurgulamasının stilini yapılandırın. Bu yapılandırma, zengin "
+"metin biçimlerine uygulanmaz."
 
 #: views/widgets/SettingsDialog.qml:141
 #, kde-format
