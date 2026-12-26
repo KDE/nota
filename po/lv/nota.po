@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the nota package.
 #
 # SPDX-FileCopyrightText: 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: nota\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
-"PO-Revision-Date: 2025-02-05 09:35+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -176,7 +177,7 @@ msgstr "Datums"
 #: views/editor/EditorView.qml:307 views/PlacesSidebar.qml:130
 #, kde-format
 msgid "Modified"
-msgstr "Modificēts"
+msgstr "Mainīts"
 
 #: views/editor/EditorView.qml:313 views/PlacesSidebar.qml:139
 #, kde-format
@@ -218,7 +219,7 @@ msgstr "Atsaukt"
 #: views/editor/EditorView.qml:383
 #, kde-format
 msgid "Redo"
-msgstr "Atatsaukt"
+msgstr "Atkārtot"
 
 #: views/editor/EditorView.qml:391
 #, kde-format
@@ -403,7 +404,7 @@ msgstr "Fonts"
 #: views/widgets/SettingsDialog.qml:37
 #, kde-format
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: views/widgets/SettingsDialog.qml:42
 #, kde-format
